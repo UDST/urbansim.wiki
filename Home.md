@@ -1,1 +1,1 @@
-Testing
+First off, go [here](http://fscottfoti.github.io/urbansim/) to read the installation instructions and mission statement for this repository.
