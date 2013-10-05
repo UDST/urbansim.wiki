@@ -10,9 +10,8 @@ price equilibration
 
 latent class models
 
-SPEED:
-parallelize segments
-
+SPEED:<br>
+parallelize segments<br>
 parallelize res/nonres/dev
 
 copy alts after computing prob
