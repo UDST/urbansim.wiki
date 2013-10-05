@@ -1,5 +1,5 @@
 TO DO:<br>
-integrate With Statsmodels (use the interface to MLE)<br>
+integrate with statsmodels (use the interface to MLE)<br>
 
 FUNCTIONALITY:<br>
 developer model<br>
@@ -17,7 +17,7 @@ check dependencies in models<br>
 unit tests<br>
 tenure choice (simple mnl)<br>
 
-ACCESSIBILITY:
+ACCESSIBILITY:<br>
 serialization (non-BOOST)<br>
 destinations/land use can only be "real" nodes<br>
 split land use among nearby nodes
