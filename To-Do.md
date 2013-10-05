@@ -1,35 +1,23 @@
-TO DO:
+TO DO:<br>
+integrate With Statsmodels (use the interface to MLE)<br>
 
-integrate With Statsmodels (use the interface to MLE)
-
-FUNCTIONALITY:
-
-developer model
-
-price equilibration
-
-latent class models
+FUNCTIONALITY:<br>
+developer model<br>
+price equilibration<br>
+latent class models<br>
 
 SPEED:<br>
 parallelize segments<br>
-parallelize res/nonres/dev
-
-copy alts after computing prob
-
+parallelize res/nonres/dev<br>
+copy alts after computing prob<br>
 reduce segments
 
-FEATURES:
-
-check dependencies in models
-
-unit tests
-
-tenure choice (simple mnl)
+FEATURES:<br>
+check dependencies in models<br>
+unit tests<br>
+tenure choice (simple mnl)<br>
 
 ACCESSIBILITY:
-
-serialization (non-BOOST)
-
-destinations/land use can only be "real" nodes
-
+serialization (non-BOOST)<br>
+destinations/land use can only be "real" nodes<br>
 split land use among nearby nodes
