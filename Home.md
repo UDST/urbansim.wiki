@@ -1,4 +1,4 @@
-## BACKGROUND
+### Background
 
 First off, go [here](http://fscottfoti.github.io/urbansim/) to read the installation instructions and mission statement for this project.
 
@@ -8,7 +8,7 @@ Go [here](wiki/architecture) to read a description of the architectural design o
 
 Go [here](utils) to learn how to use UrbanSim datasets.
 
-## Models
+### Models
 
 Go [here](wiki/minimodel) to write your first model: a "minimodel."
 
@@ -20,7 +20,7 @@ Go [here](wiki/transition) to create a transition model.
 
 Go [here](wiki/modelsystem) to run multiple models in sequence using only JSON files.
 
-## Helpful helpers
+### Helpful helpers
 
 Go [here](utils) to learn about the utils package.
 
@@ -30,7 +30,7 @@ Go [here](pmat) to learn about the matrix abstraction pmat to run estimations on
 
 Go [here](couchdb) to learn about storing JSON documents in couchdb.
 
-## Visualization
+### Visualization
 
 Go [here](urbancanvas) to learn about integration with the UrbanCanvas GIS product.
 
