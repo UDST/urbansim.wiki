@@ -1,4 +1,3 @@
 First off, go [here](http://fscottfoti.github.io/urbansim/) to read the installation instructions and mission statement for this project.
 
-Next go [here](Intro to Pandas, Notebooks, and Vincent) to learn a bit about the tools of the trade: Pandas, Ipython and Notebooks, and Vincent for interactive charts.
-
+Next go [here](Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the tools of the trade: Pandas, Ipython and Notebooks, and Vincent for interactive charts.
