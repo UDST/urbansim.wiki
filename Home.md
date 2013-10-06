@@ -6,7 +6,7 @@ Go [here](wiki/architecture) to read a description of the architectural design o
 
 Go [here](utils) to learn how to use UrbanSim datasets.
 
-Go [here](wiki/minimodel) to write your first "minimodel."
+Go [here](wiki/minimodel) to write your first model: a "minimodel."
 
 Go [here](wiki/hedonic) to write your first hedonic.
 
