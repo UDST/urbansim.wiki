@@ -3,3 +3,27 @@ First off, go [here](http://fscottfoti.github.io/urbansim/) to read the installa
 Go [here](wiki/Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the tools of the trade: Pandas, Ipython and Notebooks, and Vincent or go straight to the [example](http://fscottfoti.github.io/urbansim/vincentexample.html).
 
 Go [here](wiki/architecture) to read a description of the architectural design of new UrbanSim framework.
+
+Go [here](utils) to learn how to use UrbanSim datasets.
+
+Go [here](wiki/minimodel) to write your first "minimodel."
+
+Go [here](wiki/hedonic) to write your first hedonic.
+
+Go [here](wiki/locationchoice) to create a location choice model.
+
+Go [here](wiki/transition) to create a transition model.
+
+Go [here](wiki/modelsystem) to run multiple models in sequence using only JSON files.
+
+Go [here](utils) to learn about the utils package.
+
+Go [here](scripts) to learn about the helper scripts.
+
+Go [here](pmat) to learn about the matrix abstraction pmat to run estimations on the GPU.
+
+Go [here](couchdb) to learn about storing JSON documents in couchdb.
+
+Go [here](urbancanvas) to learn about integration with the UrbanCanvas GIS product.
+
+Go [here](urbansimd) to learn about urbansimd, the web service for serving spatial indicators.
