@@ -4,7 +4,7 @@ First off, go [here](http://synthicity.github.io/urbansim/) to read the installa
 
 Go [here](wiki/Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the tools of the trade: Pandas, IPython and Notebooks, and Vincent or go straight to the [example](http://fscottfoti.github.io/urbansim/vincentexample.html).
 
-Go [here](wiki/architecture) to read a description of the architectural design of new UrbanSim framework.
+Go [here](wiki/system-architecture) to read a description of the architectural design of new UrbanSim framework.
 
 Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
 
