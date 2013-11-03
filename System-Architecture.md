@@ -4,7 +4,7 @@ As such, this is a *very* flexible framework.  In it's most flexible conceptuali
 
 Each model is expected to depend on Pandas functionality and on data that is mostly stored in hdf5 format (although other formats are easily supported, as long as they are supported by Pandas).  This example executes a hedonic model that is just a statsmodels linear regression.  In fact, **any regression at all** could be configured in json this way, not just one that predicts home values.
 
-To summarize (detailed information on all the parameters is provided elsewhere in this documentation), the hdf5 table which contains the home values is specified, as well as the model to use, filers are used to remove invalid observations, _table_sim_ specifies a different table for simulation thant he one used for estimation, the dependent variable and independent variables are specified, and certain output names and filenames are specified.
+To summarize (detailed information on all the parameters is provided elsewhere in this documentation), the hdf5 table which contains the home values is specified, as well as the model to use, filters are used to remove invalid observations, table_sim specifies a different table for simulation than the one used for estimation, the dependent variable and independent variables are specified, and certain output names and filenames are specified.
 
 Another great byproduct of this formulation is that all the code which executes a model exists in essentially [one file](https://github.com/synthicity/urbansim/blob/master/synthicity/urbansim/hedonicmodel.py).  A reasonably advanced user of Pandas ought to be able to peruse the file to find out exactly what the model does and to make any modifications necessary that are particular to their use case. 
 
