@@ -2,7 +2,7 @@ The general idea with the new UrbanSim is to make models more generic.  To overs
 
 As such, this is a *very* flexible framework.  In it's most flexible conceptualization, it can be thought of as a wrapper for the statsmodels module, which enables the configuration of such statistical models using ".json" configuration documents.  
 
-```
+```json
 {
   "table": "dset.households",
   "model": "locationchoicemodel",
