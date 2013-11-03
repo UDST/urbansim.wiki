@@ -6,6 +6,8 @@ Go [here](wiki/Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the
 
 Go [here](wiki/architecture) to read a description of the architectural design of new UrbanSim framework.
 
+Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
+
 Go [here](utils) to learn how to use the new UrbanSim datasets.
 
 ### Models
