@@ -8,4 +8,4 @@ fetch_data.py is an example script for downloading data from a Postgres database
 
 view_hdf5.py is a script that prints and describes all tables in a given hdf5 file.  Pass the hdf5 file as an argument which lets you look at UrbanSim input and output files.
 
-condense_hdf5.py is a script that removes all variables from an hdf5 that are not referred to in the json configuration files anywhere.  Use this to "freeze" your models for easy distribution of data - in many cases this can reduce file sizes by 10x or more.
+condense_hdf5.py is a script that removes all variables from an hdf5 that are not referred to in the json configuration files anywhere.  Use this to "freeze" your models for easy distribution of data - in many cases this can reduce file sizes by 10x or more (the variables won't be available in the new hdf5 file if you want to change your models in the future).
