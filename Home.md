@@ -24,16 +24,16 @@ Go [here](wiki/modelsystem) to run multiple models in sequence using only JSON f
 
 ### Helpful helpers
 
-Go [here](utils) to learn about the utils package.
+Go [here](wiki/utils) to learn about the utils package.
 
-Go [here](scripts) to learn about the helper scripts.
+Go [here](wiki/scripts) to learn about the helper scripts.
 
-Go [here](pmat) to learn about the matrix abstraction pmat to run estimations on the GPU.
+Go [here](wiki/pmat) to learn about the matrix abstraction pmat to run estimations on the GPU.
 
-Go [here](couchdb) to learn about storing JSON documents in couchdb.
+Go [here](wiki/couchdb) to learn about storing JSON documents in couchdb.
 
 ### Visualization
 
-Go [here](urbancanvas) to learn about integration with the UrbanCanvas GIS product.
+Go [here](wiki/urbancanvas) to learn about integration with the UrbanCanvas GIS product.
 
-Go [here](urbansimd) to learn about urbansimd, the web service for serving spatial indicators.
+Go [here](wiki/urbansimd) to learn about urbansimd, the web service for serving spatial indicators.
