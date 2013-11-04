@@ -43,31 +43,36 @@ class BayAreaDataset(dataset.Dataset):
 
 There are a few methods in the default dataset.py class that are worth mentioning briefly here.
 
-save_toinputfile(name, df) saves a dataframe back to the original hdf5 file.  By default, the original hdf5 file is **never** modified.
+_**Table Manipulation:**_
 
-save_tmptbl(name, df) does exactly the opposite, saving the file temporarily in a way that will never be written to disk for permanent storage.
+**save_toinputfile(name, df)** saves a dataframe back to the original hdf5 file.  By default, the original hdf5 file is **never** modified.
 
-save_table(name) specifies the name of a table that should be written to disk the next time save_output is called.
+**save_tmptbl(name, df)** does exactly the opposite, saving the file temporarily in a way that will never be written to disk for permanent storage.
 
-save_output(filename) writes all tables that should be stored permanently to disk at the location specified by filename.
+**save_table(name)** specifies the name of a table that should be written to disk the next time save_output is called.
 
-save_coeffs(filename) saves any coefficients of models to disk at the specified filename.
+**save_output(filename)** writes all tables that should be stored permanently to disk at the location specified by filename.
 
-store_coeff(name,value,fnames) stores the vector of coefficients represented by value under the name "name" with an optional associated vector of variable names specified by fnames.
+_**Coefficient manipulation:**_
 
-load_coeff(name) returns the coefficients stored under "name"
+**save_coeffs(filename)** saves any coefficients of models to disk at the specified filename.
 
-load_fnames(name) returns the fnames stored under "name"
+**store_coeff(name,value,fnames)** stores the vector of coefficients represented by value under the name "name" with an optional associated vector of variable names specified by fnames.
 
-load_coeff_series(name) returns a Pandas series of coefficients keyed by fname and with values that represent the coefficients
+**load_coeff(name)** returns the coefficients stored under "name"
 
-store_attr(name,year,value) is the best way to save a simulated attribute.  value should be a Pandas series that is saved with the given name and year.  When the output is written to disk, a dataframe will be stored under the name with columns for every year that was stored.
+**load_fnames(name)** returns the fnames stored under "name"
 
-load_attr(name,year) is the best way to load a simulated attribute.  This is the mechanism a model uses to act on the results of a previous model.  In fact, it is the primary way for models to communicate with each other at all.  One model simulates an attribute which gets stored using store_attr and some later model can access that data using load_attr.
+**load_coeff_series(name)** returns a Pandas series of coefficients keyed by fname and with values that represent the coefficients
 
-compute_range(attr,dist,agg) is used to perform simple accessibility aggregations using data from the travel model.  This function is quite short so I encourage reading it all, but it's power is not to be underestimated.  Passing in an attribute which is keyed on zone_id and having a standard UrbanSim "travel_data" table allows the aggregation of all values within a zone-to-zone distance specified by "dist."  The default aggregation is "sum."  This method can be used to sum all of the attribute within a travel time provided by the travel model.
+_**Storage and use of simulated attributes:**_
 
-join_for_field(table,tblname,foreign_key,fieldname) is a shortcut for pd.merge(table,self.fetch(tblname)[[fieldname]],left_on=foreign_key,right_index=True).  Basically you want to access a field in another table using the foreign key in the left table which index the right table.  I eventually realized this is the same as dset.tblname[fieldname].ix[table.foreign_key] which is more or less intuitive depending on how you look at it.
+**store_attr(name,year,value)** is the best way to save a simulated attribute.  _value_ should be a Pandas series that is saved with the given name and year.  When the output is written to disk, a dataframe will be stored under the name with columns for every year that was stored.
 
+**load_attr(name,year)** is the best way to load a simulated attribute.  This is the mechanism a model uses to act on the results of a previous model.  In fact, it is the primary way for models to communicate with each other at all.  One model simulates an attribute which gets stored using store_attr and some later model can access that data using load_attr.
 
+_**Other methods:**_
 
+**compute_range(attr,dist,agg) ** is used to perform simple accessibility aggregations using data from the travel model.  This function is quite short so I encourage reading it all, but it's power is not to be underestimated.  Passing in an attribute which is keyed on zone_id and having a standard UrbanSim "travel_data" table allows the aggregation of all values within a zone-to-zone distance specified by "dist."  The default aggregation is "sum."  This method can be used to sum all of the attribute within a travel time provided by the travel model.
+
+**join_for_field(table,tblname,foreign_key,fieldname)** is a shortcut for pd.merge(table,self.fetch(tblname)[[fieldname]],left_on=foreign_key,right_index=True).  Basically you want to access a field in another table using the foreign key in the left table which is the index in the right table (this occurs a **lot** in UrbanSim).  I eventually realized this is the same as dset.tblname.fieldname[table.foreign_key] which is more or less intuitive depending on how you look at it.
