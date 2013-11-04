@@ -18,11 +18,11 @@ Go [here](wiki/hedonic) to write your first hedonic.
 
 Go [here](wiki/locationchoice) to create a location choice model.
 
-Go [here](wiki/networks) to create accessibility variables using UrbanAccess.
-
 Go [here](wiki/transition) to create a transition model.
 
 Go [here](wiki/modelsystem) to run multiple models in sequence using only JSON files.
+
+Go [here](wiki/networks) to create accessibility variables using UrbanAccess.
 
 ### Helpful helpers
 
