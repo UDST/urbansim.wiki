@@ -20,7 +20,7 @@ _**Non-residential:**_<br>
 2) **Location choices** - models which predict location choices usually segmented by employment sector (usually includes relocation rates).<br>
 3) **Transition models** - Also provided as **control totals** from the regional government to capture macroeconomic forecasts of employment growth.<br>
 
-Development:
+_**Development:**_<br>
 Some representation of development must be captured to accurately represent regional real estate markets.  There are typically one of:<br>
 A) **Development project location choice models** - the easiest way to represent development is to sample from all recent development projects, estimate a model on where development is currently being located, and find an appropriate location for a given sampled development.<br>
 B) **Pro forma based developer models** - taking the perspective of the developer, there models can be used to meet predicted demand while accounting for the predicted rent in a given submarket in the city.  In other words, development will only happen where the predicted rent is high enough to cover costs of construction and a moderate profit, and will occur more-or-less to meet demand based on the location choice models and control totals.  This kind of developer model is highly flexible as it can include accounting for various planning policies including affordable housing, parking requirements, subsidies of various kinds, density bonuses, and similar policies.<br>
