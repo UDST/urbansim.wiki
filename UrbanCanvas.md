@@ -1,4 +1,4 @@
-For now, the best place to learn about displaying UrbanSim outputs within UrbanCanvas is via the blog at synthicity.com.  As of now, there are three parts to the series:
+The best place to learn about displaying UrbanSim outputs within UrbanCanvas is via the blog at synthicity.com.  As of now, there are three parts to the series:
 
 http://www.synthicity.com/2/post/2013/09/putting-it-all-together-the-urbancanvas-workflow-part-i.html
 
