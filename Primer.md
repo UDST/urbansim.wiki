@@ -10,12 +10,12 @@ for i in range(NUMYEARSINSIMULATION):
 
 The set of models absolutely varies by implementation due to the data availability and cleanliness, time and resources that can be devoted to the end product, and specific research questions that are desired to be answered.  The set of models almost always includes at least the following:
 
-Residential:
+Residential:<br>
 1) Hedonics - models which predict real estate prices on different residential building types.<br>
 2) Location choices - models which predict where different types of households will choose to live, usually segmented by income and sometimes by other demographics.  These models frequently include relocation models to capture the varying rates of relocation by households of different demographics.<br>
 3) Transition models - Usually provided as **control totals** from the regional governments which provide macroeconomic forecasts of the number of households segmented by different demographics.<br>
 
-Non-residential:
+Non-residential:<br>
 1) Hedonics - analogous to the above except for non-residential building types.<br>
 2) Location choices - models which predict location choices usually segmented by employment sector (usually includes relocation rates).<br>
 3) Transition models - Also provided as **control totals** from the regional government to capture macroeconomic forecasts of employment growth.<br>
