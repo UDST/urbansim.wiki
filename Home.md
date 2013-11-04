@@ -8,7 +8,7 @@ Go [here](wiki/system-architecture) to read a description of the architectural d
 
 Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
 
-Go [here](utils) to learn how to use the new UrbanSim datasets.
+Go [here](wiki/datasets) to learn how to use the new UrbanSim datasets.
 
 ### Models
 
