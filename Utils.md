@@ -1,4 +1,4 @@
-The [utils] directory contains a few easy-to-use Python utilities.
+The [utils](https://github.com/synthicity/urbansim/tree/master/synthicity/utils) directory contains a few easy-to-use Python utilities.
 
 [misc.py](https://github.com/synthicity/urbansim/blob/master/synthicity/utils/misc.py) contains the following miscellaneous helper functions.
 
