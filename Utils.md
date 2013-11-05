@@ -20,6 +20,10 @@ There are a number of helper function that are used within UrbanSim but will be 
 
 **naicsname(val)** converts NAICS sector ids to sector names
 
-**resultstotable(fnames,results)** writes statsmodels results to a pretty printed table on the console.  **resultstocsv(fit,fnames,results,filename,hedonic=0,tolatex=1,tblname=None)** writes the same output to a csv.  **resultstolatex(fit,fnames,results,filename,hedonic=0,tblname=None)** writes the same output to an hedonic.
+**resultstotable(fnames,results)** writes statsmodels results to a pretty printed table on the console. 
+
+**resultstocsv(fit,fnames,results,filename,hedonic=0,tolatex=1,tblname=None)** writes the same output to a csv.  
+
+**resultstolatex(fit,fnames,results,filename,hedonic=0,tblname=None)** writes the same output to an hedonic.
 
 **get_run_number()** returns the automatically incremented unique run number for this execution of UrbanSim (this call also increments the run number)
