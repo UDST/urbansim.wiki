@@ -18,7 +18,9 @@ The [utils](https://github.com/synthicity/urbansim/tree/master/synthicity/utils)
 
 There are a number of helper function that are used within UrbanSim but will be of less use to an end user.  They will be described very briefly here:
 
-**series64bitto32bit(s)** convert from 64 bit to 32 bit to save memory.  **df64bitto32bit(tbl)** does the same thing for a whole table.
+**series64bitto32bit(s)** convert from 64 bit to 32 bit to save memory.  
+
+**df64bitto32bit(tbl)** does the same thing for a whole table.
 
 **naicsname(val)** converts NAICS sector ids to sector names
 
