@@ -12,7 +12,7 @@ Each model is passed global variables which are available to the code in your JS
 
 Keep in mind that the dataset and variables class get passed in your [run_json](wiki/modelsystem) starter script.  You have complete control over where the data comes from and how to compute variables.
 
-There are the parameters that are available to your minimodel:
+These are the parameters that are available to your minimodel:
 
 * **table** is the name of the table to operate on.  This should be a Pandas DataFrame.  Specifying "dset.buildings" by default will look for your buildings table is your dataset class.  **This table will be accessible by the name ```_tbl_``` for any variables you want to create.
 * **writetotmp** stores the table temporarily under the specified name.  In this case, setting "writetotmp" will overwrite buildings so that any subsequent call to dset.buildings will include the variables computed by your minimodel.
