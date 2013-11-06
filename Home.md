@@ -14,7 +14,7 @@ Go [here](wiki/datasets) to learn how to use the new UrbanSim datasets.
 
 Go [here](wiki/minimodel) to write your first model: a "minimodel."
 
-Go [here](wiki/hedonic) to write your first hedonic.
+Go [here](wiki/hedonicmodel) to write your first hedonic.
 
 Go [here](wiki/locationchoice) to create a location choice model.
 
