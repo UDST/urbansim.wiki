@@ -17,7 +17,7 @@ These are the parameters that are available to your minimodel:
 * **table** is the name of the table to operate on.  This should be a Pandas DataFrame.  Specifying "dset.buildings" by default will look for your buildings table is your dataset class.  **This table will be accessible by the name ```_tbl_``` for any variables you want to create**.
 * **writetotmp** stores the table temporarily under the specified name.  In this case, setting "writetotmp" will overwrite buildings so that any subsequent call to dset.buildings will include the variables computed by your minimodel.
 * **model** tells the model system which model to execute.  This one is a "minimodel."
-* **var_lib** contains the variable definitions.  It is a dictionary of key-value paris where the keys are the variable names that get created and the values are the variable specifications.  The "zone_id" variable below takes the zone_id from dset.parcels and assigns it to dset.buildings.  In UrbanSim parlance, this variables performs a "disaggregate" of zone_id from to parcel to building.
+* **var_lib** contains the variable definitions.  It is a dictionary of key-value pairs where the keys are the variable names that get created and the values are the variable specifications.  The "zone_id" variable below takes the zone_id from dset.parcels and assigns it to dset.buildings.  In UrbanSim parlance, this variables performs a "disaggregate" of zone_id from to parcel to building.
 * **ind_vars** is the actual variables that will be computed.  "var_lib" is allowed to contain as many variable definitions as you want, but "ind_vars" tells the model system which variables to actually compute (this is for performance reasons, and later will be used to create actual model specifications).
 
 ```json
