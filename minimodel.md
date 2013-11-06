@@ -4,7 +4,7 @@ I highly suggest digging into the actual code for these models to get a feel for
 
 The mini model introduces a few concepts:
 
-Each model is passed global variables which are available to the code in your JSON file.  These include.
+Each model is passed global variables which are available to the code in your JSON file.  These include:
 
 * **dset** gives you access to the dataset class you created and this is where all your data comes from.
 * **year** is the year for the simulation, if simulating.  This allows you to compute lag variables (on previous years)
