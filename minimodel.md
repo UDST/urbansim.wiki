@@ -8,7 +8,7 @@ Each model is passed global variables which are available to the code in your JS
 
 * **dset** gives you access to the dataset class you created and this is where all your data comes from.
 * **year** is the year for the simulation, if simulating.  This allows you to compute lag variables (on previous years)
-* **variables** is optional and gives access to variables.py file you can optionally create.  variables.py is a simple Python file that gives you a place to compute any variables that don't fun within the JSON paradigm . In the old UrbanSim these were simply called "Python variables" - now there's a file that contains all the code in one place, for all the implementation specific custom code.
+* **variables** is optional and gives access to variables.py file you can optionally create.  variables.py is a simple Python file that gives you a place to compute any variables that don't fit within the JSON paradigm. In the old UrbanSim these were simply called "Python variables" - now there's a file that contains all the code in one place, for all the implementation specific custom code.
 
 Keep in mind that the dataset and variables class get passed in your [run_json](wiki/modelsystem) starter script.  You have complete control over where the data comes from and how to compute variables.
 
