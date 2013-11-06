@@ -1,5 +1,4 @@
 
-
 Household transition model:
 
 ```json
@@ -16,7 +15,7 @@ Household transition model:
 
 Jobs transition model:
 
-```
+```json
 {
   "table": "dset.jobs",
   "writetotmp": "jobs",
