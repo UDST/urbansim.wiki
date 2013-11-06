@@ -1,4 +1,4 @@
-Right now, every model has a [run_json.py](https://github.com/synthicity/urbansim/blob/master/example/run_json.py) script which executes all the models for the estimation/simulation.  This is subject to change in the future, but it's a very simple and flexible way to execute a simulation.
+Right now, every model system has a [run_json.py](https://github.com/synthicity/urbansim/blob/master/example/run_json.py) script which executes all the models for the estimation/simulation.  This is subject to change in the future, but it's a very simple and flexible way to execute a simulation.
 
 The sample shown below simply creates the dataset, calls "run_model" in the _misc_ module to execute the model.  First, each model is passed "estimate=1" to perform estimation and then a for loop is executed for the number of simulated years and "run_model" is called again for simulation.  The actual JSON models that will get executed are passed on the command line - I typically call the model system with a [one line shell script](https://github.com/synthicity/urbansim/blob/master/example/run.sh).
 
