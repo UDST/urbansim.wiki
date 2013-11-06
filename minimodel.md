@@ -2,7 +2,7 @@ UrbanSim is designed to run numerous "models" in sequence, each of which is conf
 
 I highly suggest digging into the actual code for these models to get a feel for what each model does.  The largest model is only about 150 lines of code and should be fairly comprehensible to people with experience with Python / Pandas.  The minimodel is about 15 lines of code.
 
-The mini model introduces a few concepts:
+The mini model introduces a few concepts which are true of all UrbanSim models.
 
 Each model is passed global variables which are available to the code in your JSON file.  These include:
 
