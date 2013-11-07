@@ -16,7 +16,7 @@ Go [here](wiki/minimodel) to write your first model: a "minimodel."
 
 Go [here](wiki/hedonicmodel) to write your first hedonic.
 
-Go [here](wiki/locationchoice) to create a location choice model.
+Go [here](wiki/locationchoicemodel) to create a location choice model.
 
 Go [here](wiki/transition) to create a transition model.
 
