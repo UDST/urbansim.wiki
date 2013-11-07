@@ -7,10 +7,10 @@ The household transition model shown below is a very simple transition model.  T
 * **model** is always set to transitionmodel for a transition model
 * **first_year** is to indicate that no transition will occur for this year
 * **control_totals** is the name of a DataFrame which indicates the growth targets, and a sample file is shown below this JSON file
-* **amount_field** is a field in the _control\_totals_ DataFrame which sets the targets
+* **amount_field** is a field in the control_totals DataFrame which sets the targets
 * **geography_field** is used to specify the field that should be set to _-1_ for new agents
 
-As an example, this transition model in year 2011 would add 2000 new households (the difference between the _amount\_field_ from 2010 to 2011) by sampling randomly from existing households and setting the _geography\_field_ to _-1_ so that new households will get placed by the location choice model which is executed subsequent to this model.
+As an example, this transition model in year 2011 would add 2000 new households (the difference between the amount_field from 2010 to 2011) by sampling randomly from existing households and setting the geography_field to _-1_ so that new households will get placed by the location choice model which is executed subsequent to this model.
 
 ```json
 {
