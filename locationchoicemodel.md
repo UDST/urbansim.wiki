@@ -57,4 +57,28 @@ It is an important characteristic of choice models that they only differentiate 
 
 A note on relocation rates:
 
-Relocation rates
+Relocation rates are stored in a rate table like the one below for households. The parameters passed to UrbanSim are the "rate_table" which identified the location of the DataFrame shown here and the "rate_field" which identifies a column which contains a simple probability of relocating for a person which meets the criterion set by the other fields.  In this case, UrbanSim uses a naming convention on column headers to do this, where "_max" and "_min" can be appended to a field name which exists in the agents table and the agents which match the filter relocate with the rate specified.  "-1" is used when there is no max or no min.  In other words, the first row below says that age_of_head > 65 and income > 60000 has a rate of relocating of .0034.  Although the file format is a bit convoluted, these rate tables are easy to store, understand, and execute, and have existed in UrbanSim for many years.
+
+```
+   age_of_head_max  age_of_head_min  income_max  income_min  \
+0               -1               65          -1       60000   
+1               -1               65       60000       30000   
+2               -1               65       30000           0   
+3               65               40          -1       60000   
+4               65               40       60000       30000   
+5               65               40       30000           0   
+6               40                0          -1       60000   
+7               40                0       60000       30000   
+8               40                0       30000           0   
+
+   probability_of_relocating  
+0                     0.0034  
+1                     0.0025  
+2                     0.0051  
+3                     0.0135  
+4                     0.0115  
+5                     0.0172  
+6                     0.0188  
+7                     0.0248  
+8                     0.0349  
+```
