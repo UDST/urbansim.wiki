@@ -36,6 +36,6 @@ There are a number of helper function that are used within UrbanSim but will be 
 
 Perhaps the only function really necessary at this point is convert_df (other functions convert one row at a time, or convert numpy vectors directly).
 
-convert_df(df,xname='x',yname='y',srcsrid=3740,tgtsrid=4326)
+**convert_df(df,xname='x',yname='y',srcsrid=3740,tgtsrid=4326)**
 
 convert_df passes a DataFrame as df which contains columns under xname and yname which get converted from srid srcsrid to srid tgtsrid and returned back to the user.  That's it.  The conversion is quite slow.  If this is a problem, you might want to use np_coord_convert_all, which performs the conversion using multiple threads.
