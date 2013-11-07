@@ -1,2 +1,18 @@
 [Networks](https://github.com/synthicity/urbansim/blob/master/synthicity/urbansim/networks.py) are used to compute UrbanAccess accessibility variables.  Although it's encouraged to read the low-level UrbanAccess documentation, Networks provides a high-level interface to do most UrbanAccess operations in a Pandas-centric way.
 
+Computing accessibility variables is quite simple with the Networks interface, an example of which is shown below.  The networks object is initialized with a list of pickled "jar" files (the contents of which are described in the UrbanAccess documentation), a list of "factors" which are used to make impedances equivalent between networks, "maxdistances" which are used to specify the maximum radius by network, and "twoway" which specifies whether edges in the network are bidirectional or directed.  The example below creates one network only, where every impedance is multiplied by 1.0, maximum distances are set to 1500 (meters in this case) and all edges are bidrectional.
+
+Next the variable to be aggregated is retrieved, in this case by calling dset.filter_pois("Restaurants").  Although your function will not be this one, what is important is that "rest" is a DataFrame which has a column called "x" and "y" which specifies where restaurants are located (in the same coordinate system as the network).  Next the call to "net.accvar" uses the default values to compute a sum with linear decay and a radius of 1000 meters.  
+
+**"net.accvar" returns a Pandas Series where the index is the _internal_ node ids, which are a hierarchical index where the first level is the graph number and the second index is the node_ids for this graph.  This is done in order to support being able to add multiple graphs when instantiating the Networks object.  For now, a hierarchical index of internal ids is returned _even if only one graph is passed_.  The important final step of translating to external node_ids is then performed in the last line, which is usual necessary in order to perform joins in subsequent models.**
+
+```python
+net = networks.Networks([os.path.join(misc.data_dir(),'osm_bayarea.jar')],factors=[1.0],maxdistances=[1500],twoway=[True])
+
+  # get restaurants
+  rest = dset.filter_pois("Restaurants")
+  # compute access variable (1km)
+  attr = net.accvar(rest,1000)
+  # change from the internal node_ids to the external node_ids for use in UC
+  attr.index = net.external_nodeids[0]
+```
