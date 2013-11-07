@@ -18,7 +18,7 @@ Go [here](wiki/hedonicmodel) to write your first hedonic.
 
 Go [here](wiki/locationchoicemodel) to create a location choice model.
 
-Go [here](wiki/transition) to create a transition model.
+Go [here](wiki/transitionmodel) to create a transition model.
 
 Go [here](wiki/modelsystem) to run multiple models in sequence using only JSON files.
 
