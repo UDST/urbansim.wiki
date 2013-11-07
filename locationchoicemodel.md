@@ -53,7 +53,9 @@ A note on interaction variables:
 
 It is an important characteristic of choice models that they only differentiate _alternatives_, so any characteristic of the decision maker has to be _interacted_ with the alternatives.  In other words, high income people might prefer (or are not constrained by) high income neighborhoods.  The agents in the location model are merged with the alternatives (in fact each decision maker is merged with 1 chosen alternative and alt_sample_size-1 non-chosen alternatives) so that decision maker variables and alternative variables are present on the same estimation table.  Thus an interaction variable is trivial to compute, like the one below, which interacts the income of the decision maker with the average income of the zone the alternative is located within.
 
-```"income X average_income": "(_tbl_.income*_tbl_.average_income).apply(np.log1p)"```
+```python
+"income X average_income": "(_tbl_.income*_tbl_.average_income).apply(np.log1p)"
+```
 
 A note on relocation rates:
 
