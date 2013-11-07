@@ -71,7 +71,7 @@ The development transition model is a little bit more complicated still.  Here t
 
 The demands array is used to specify multiple expressions which get summed to compute total demand.  In this case, demands are computed for both households and jobs and summed, aligning on building_type_id.  Pandas performs the alignment for us, so as long as each demand as well as supply are all indexed on the same thing - building_type_id in this case - everything works exactly right (isn't Pandas great?!?).
 
-Finally, "size_field" 
+Finally, "size_field" is used to tell the model how much supply it is adding every time it samples a new building and adds it to the building list (the entire supply-demand function is not computed every time a new building is added).  Usually the "supply" expression and "size_field" are closely related, if not the same.
 
 Development transition model;
 
