@@ -33,6 +33,7 @@ Networks may also be specified (in)directly in JSON:
 
 This works exactly as just discussed and in previous model descriptions - no further description is needed.  **Remember this will write a DataFrame which is indexed on _internal_ ids which is probably a problem which should be remedied soon.**
 
+```
 {
   "model": "networks",
   "writetotmp": "nodes",
@@ -49,3 +50,4 @@ This works exactly as just discussed and in previous model descriptions - no fur
   },
   "ind_vars": ["restaurants","cafes","shopping"]
 }
+```
