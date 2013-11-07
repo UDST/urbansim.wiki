@@ -65,6 +65,14 @@ year
 ...
 ```
 
+The development transition model is a little bit more complicated still.  Here target vacancies are set in the DataFrame "dset.target_vacancies" (which is excerpted below).  Since these control totals are passed as vacancies (which must be met for increasing households and jobs by increasing the number of buildings and thus building square footage), different expressions must be set to compute demands and supply.  In this case, since vacancies are specified by building_type_id, in the supply expression the buildings must also be grouped by building_type_id to which a sum of the "all_units" variable is applied. 
+
+(This model set utilizes the concept of both "residential_units" and "nonresidential_units," the latter of which is computed by dividing the non_residential_sqft in each building by the sqft_per_job for a given building type, which are constants stored in dset.building_sqft_per_job.  "all_units" is the sum of "residential_units" and "non_residential_units."  Using this clever trick vacancy targets can be met with very little overhead.)
+
+The demands array is used to specify multiple expressions which get summed to compute total demand.  In this case, demands are computed for both households and jobs and summed, aligning on building_type_id.  Pandas performs the alignment for us, so as long as each demand as well as supply are all indexed on the same thing - building_type_id in this case - everything works exactly right (isn't Pandas great?!?).
+
+Finally, "size_field" 
+
 Development transition model;
 
 ```json
@@ -82,4 +90,19 @@ Development transition model;
   "size_field": "all_units",
   "geography_field": "parcel_id"
 }
+```
+```
+year               2010   2011   2012   2013   2014   2015   2016   2017  \
+building_type_id                                                           
+1                 0.068  0.068  0.068  0.068  0.068  0.068  0.068  0.068   
+2                 0.093  0.093  0.093  0.093  0.093  0.093  0.093  0.093   
+3                 0.095  0.095  0.095  0.095  0.095  0.095  0.095  0.095   
+4                 0.063  0.063  0.063  0.063  0.063  0.063  0.063  0.063   
+5                 0.063  0.063  0.063  0.063  0.063  0.063  0.063  0.063   
+6                 0.066  0.066  0.066  0.066  0.066  0.066  0.066  0.066   
+7                 0.063  0.063  0.063  0.063  0.063  0.063  0.063  0.063   
+8                 0.074  0.074  0.074  0.074  0.074  0.074  0.074  0.074   
+31                0.074  0.074  0.074  0.074  0.074  0.074  0.074  0.074   
+51                0.074  0.074  0.074  0.074  0.074  0.074  0.074  0.074   
+61                0.068  0.068  0.068  0.068  0.068  0.068  0.068  0.068   
 ```
