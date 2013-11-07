@@ -12,6 +12,7 @@ The household transition model shown below is a very simple transition model.  T
 
 As an example, this transition model in year 2011 would add 2000 new households (the difference between the amount_field from 2010 to 2011) by sampling randomly from existing households and setting the geography_field to _-1_ so that new households will get placed by the location choice model which is executed subsequent to this model.
 
+Household transition model:
 ```json
 {
   "table": "dset.households",
@@ -39,6 +40,8 @@ year
 ```
 
 The jobs transition model is perfectly analogous to the household transition model, except that in this case there are additional fields in the control_totals DataFrame.  The transition model matches these fields to the agents DataFrame - e.g. if sector_id and home_based_status occur in dset.annual_employment_control_totals, those columns must also exist in dset.jobs.  When control totals are specified e.g. by sector, then the transition model understands to look for differences from year to year for each sector and to sample only those jobs which are in that sector to add as new jobs.
+
+Jobs transition model:
 
 ```json
 {
