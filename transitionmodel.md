@@ -38,8 +38,7 @@ year
 ...
 ```
 
-
-Jobs transition model:
+The jobs transition model is perfectly analogous to the household transition model, except that in this case there are additional fields in the control_totals DataFrame.  The transition model matches these fields to the agents DataFrame - e.g. if sector_id and home_based_status occur in dset.annual_employment_control_totals, those columns must also exist in dset.jobs.  When control totals are specified e.g. by sector, then the transition model understands to look for differences from year to year for each sector and to sample only those jobs which are in that sector to add as new jobs.
 
 ```json
 {
@@ -51,6 +50,16 @@ Jobs transition model:
   "geography_field": "building_id",
   "amount_field": "number_of_jobs"
 }
+```
+```
+      sector_id  home_based_status  number_of_jobs
+year                                              
+2010         11                  0             809
+2010         21                  0             507
+2010         22                  0            2272
+2010         23                  0           19753
+2010         31                  0            3100
+...
 ```
 
 Development transition model;
