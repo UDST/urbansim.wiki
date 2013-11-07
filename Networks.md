@@ -28,3 +28,24 @@ accvar(df,distance,node_ids=None,xname='x',yname='y',vname=None,agg="AGG_SUM",de
 * **vname** is the name of the variable to be aggregated - e.g. rent or income or population - if it's not passed, all locations are given a value of _1_ as if this is a POI dataset
 * **agg** passes (as a string) possible aggregations which are AGG_SUM, AGG_MEAN, AGG_STDDEV
 * **decay** passes the decay to apply (as a string) which is one of DECAY_LINEAR, DECAY_EXP, and DECAY_FLAT (no decay)
+
+Networks may also be specified (in)directly in JSON:
+
+This works exactly as just discussed and in previous model descriptions - no further description is needed.  **Remember this will write a DataFrame which is indexed on _internal_ ids which is probably a problem which should be remedied soon.**
+
+{
+  "model": "networks",
+  "writetotmp": "nodes",
+  "networks": {
+    "filenames": ["osm_bayarea.jar"],
+    "factors": [1.0],
+    "maxdistances": [2000],
+    "twoway": [1]
+  },
+  "var_lib": {
+    "restaurants": "NETWORKS.accvar(dset.filter_pois('Restaurants'),2000).apply(np.log1p)",
+    "cafes": "NETWORKS.accvar(dset.filter_pois('Cafes'),2000).apply(np.log1p)",
+    "shopping": "NETWORKS.accvar(dset.filter_pois('Novelty'),2000).apply(np.log1p)"
+  },
+  "ind_vars": ["restaurants","cafes","shopping"]
+}
