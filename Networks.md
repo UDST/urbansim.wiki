@@ -9,12 +9,12 @@ Next the variable to be aggregated is retrieved, in this case by calling dset.fi
 ```python
 net = networks.Networks([os.path.join(misc.data_dir(),'osm_bayarea.jar')],factors=[1.0],maxdistances=[1500],twoway=[True])
 
-  # get restaurants
-  rest = dset.filter_pois("Restaurants")
-  # compute access variable (1km)
-  attr = net.accvar(rest,1000)
-  # change from the internal node_ids to the external node_ids for use in UC
-  attr.index = net.external_nodeids[0]
+# get restaurants
+rest = dset.filter_pois("Restaurants")
+# compute access variable (1km)
+attr = net.accvar(rest,1000)
+# change from the internal node_ids to the external node_ids for use in UC
+attr.index = net.external_nodeids[0]
 ```
 
 Additional parameters may also be passed to accvar:
