@@ -4,7 +4,7 @@ Computing accessibility variables is quite simple with the Networks interface, a
 
 Next the variable to be aggregated is retrieved, in this case by calling dset.filter_pois("Restaurants").  Although your function will not be this one, what is important is that "rest" is a DataFrame which has a column called "x" and "y" which specifies where restaurants are located (in the same coordinate system as the network).  Next the call to "net.accvar" uses the default values to compute a sum with linear decay and a radius of 1000 meters.  
 
-**"net.accvar" returns a Pandas Series where the index is the _internal_ node ids, which are a hierarchical index where the first level is the graph number and the second index is the node_ids for this graph.  This is done in order to support being able to add multiple graphs when instantiating the Networks object.  For now, a hierarchical index of internal ids is returned _even if only one graph is passed_.  The important final step of translating to external node_ids is then performed in the last line, which is usual necessary in order to perform joins in subsequent models.**
+**"net.accvar" returns a Pandas Series where the index is the _internal_ node ids, which are a hierarchical index where the first level is the graph number and the second index is the node_ids for this graph.  This is done in order to support being able to add multiple graphs when instantiating the Networks object.  For now, a hierarchical index of internal ids is returned _even if only one graph is passed_.  The important final step of translating to external node_ids is then performed in the last line, which is usually necessary in order to perform joins in subsequent models.**
 
 ```python
 net = networks.Networks([os.path.join(misc.data_dir(),'osm_bayarea.jar')],factors=[1.0],maxdistances=[1500],twoway=[True])
@@ -16,3 +16,15 @@ net = networks.Networks([os.path.join(misc.data_dir(),'osm_bayarea.jar')],factor
   # change from the internal node_ids to the external node_ids for use in UC
   attr.index = net.external_nodeids[0]
 ```
+
+Additional parameters may also be passed to accvar:
+
+accvar(df,distance,node_ids=None,xname='x',yname='y',vname=None,agg="AGG_SUM",decay="DECAY_LINEAR")
+
+* **df** is the DataFrame to pass
+* **distance** is the radius for the aggregation
+* **node_ids** may be passed if they have already been computed
+* **x** and **y** may contain the position of each agent to be aggregated - this should be in the same coordinate system as the network
+* **vname** is the name of the variable to be aggregated - e.g. rent or income or population - if it's not passed, all locations are given a value of _1_ as if this is a POI dataset
+* **agg** passes (as a string) possible aggregations which are AGG_SUM, AGG_MEAN, AGG_STDDEV
+* **decay** passes the decay to apply (as a string) which is one of DECAY_LINEAR, DECAY_EXP, and DECAY_FLAT (no decay)
