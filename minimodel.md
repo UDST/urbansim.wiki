@@ -18,7 +18,7 @@ These are the parameters that are available to your minimodel:
 * **writetotmp** stores the table temporarily under the specified name.  In this case, setting "writetotmp" will overwrite buildings so that any subsequent call to dset.buildings will include the variables computed by your minimodel.
 * **model** tells the model system which model to execute.  This one is a "minimodel."
 * **var_lib** contains the variable definitions.  It is a dictionary of key-value pairs where the keys are the variable names that get created and the values are the variable specifications.  The "zone_id" variable below takes the zone_id from dset.parcels and assigns it to dset.buildings.  In UrbanSim parlance, this variable performs a "disaggregate" of zone_id from to parcel to building.  The "zone_id" is now available to all subsequent models in the dset.buildings table.
-* **ind_vars** is a list of the actual variables that will be computed.  "var_lib" is allowed to contain as many variable definitions as you want, but "ind_vars" tells the model system which variables to actually computed (this is for performance reasons, and later will be used to create actual model specifications).
+* **ind_vars** is a list of the actual variables that will be computed.  "var_lib" is allowed to contain as many variable definitions as you want, but "ind_vars" tells the model system which variables to actually compute (this is for performance reasons, and later will be used to create actual model specifications).
 
 ```json
 {
