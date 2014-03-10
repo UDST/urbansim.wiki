@@ -39,3 +39,7 @@ Go [here](wiki/couchdb) to learn about storing JSON documents in couchdb.
 Go [here](wiki/urbancanvas) to learn about integration with the UrbanCanvas GIS product.
 
 Go [here](wiki/urbansimd) to learn about urbansimd, the web service for serving spatial indicators.
+
+## FAQ
+
+Go [here](wiki/FAQ) to access a list of frequently asked questions.
