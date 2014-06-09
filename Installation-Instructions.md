@@ -10,7 +10,7 @@ Install software
 * Install Anaconda as the python distribution (highly recommended, but not strictly required)
     * https://store.continuum.io/cshop/anaconda/
 * Install UrbanSim
-    * open terminal, cd to the urbansim directory, run “python setup.py develop”
+    * open the terminal, cd to the urbansim directory, run “python setup.py develop”.  We promise this is the ONLY time you will ever use the console/terminal.
     * eventually this will become an easy_install package
 
 Optional steps
