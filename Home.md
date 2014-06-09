@@ -1,6 +1,8 @@
 ### Background
 
-First off, go [here](http://synthicity.github.io/urbansim/) to read the installation instructions and mission statement for this project.
+First off, go [here](https://github.com/synthicity/urbansim/blob/master/README.md) to read the mission statement for this project.
+
+Go [here](https://github.com/synthicity/urbansim/wiki/Installation-Instructions) to read the latest installation notes.
 
 Go [here](wiki/Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the tools of the trade: Pandas, IPython and Notebooks, and Vincent or go straight to the [example](http://fscottfoti.github.io/urbansim/vincentexample.html).
 
