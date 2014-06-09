@@ -5,3 +5,5 @@ http://www.synthicity.com/2/post/2013/09/putting-it-all-together-the-urbancanvas
 http://www.synthicity.com/2/post/2013/10/putting-it-all-together-the-urbancanvas-workflow-part-ii.html
 
 http://www.synthicity.com/2/post/2013/10/urbancanvas-part-iii-exploring-the-result-of-a-custom-analysis.html
+
+http://www.synthicity.com/blog/whats-coming-to-urbancanvas
