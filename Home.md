@@ -14,7 +14,9 @@ Go [here](wiki/datasets) to learn how to use the new UrbanSim datasets.
 
 ### Models
 
-Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
+Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
+
+The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
 
 Go [here](wiki/networks) to create accessibility variables using UrbanAccess.
 
