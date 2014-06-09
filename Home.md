@@ -4,7 +4,7 @@ First off, go [here](https://github.com/synthicity/urbansim/blob/master/README.m
 
 Go [here](https://github.com/synthicity/urbansim/wiki/Installation-Instructions) to read the latest installation notes.
 
-Go [here](wiki/Intro-to-Pandas,-Notebooks,-and-Vincent) to learn a bit about the tools of the trade: Pandas, IPython and Notebooks, and Vincent or go straight to the [example](http://fscottfoti.github.io/urbansim/vincentexample.html).
+Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPython-Notebooks) to learn a bit about the tools of the trade: Pandas and IPython Notebooks
 
 Go [here](wiki/system-architecture) to read a description of the architectural design of the new UrbanSim framework.
 
