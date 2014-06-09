@@ -10,6 +10,8 @@ Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to 
 
 Go [here](wiki/system-architecture) to read a description of the architectural design of the new UrbanSim framework.
 
+Go [here](wiki/estimation) to learn how to estimate models in the ipython notebook.
+
 Go [here](wiki/datasets) to learn how to use the new UrbanSim datasets.
 
 ### Models
