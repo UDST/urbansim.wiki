@@ -23,7 +23,3 @@ Go [here](wiki/networks) to create accessibility variables using UrbanAccess.
 ### Visualization
 
 Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product.
-
-## FAQ
-
-Go [here](wiki/FAQ) to access a list of frequently asked questions.
