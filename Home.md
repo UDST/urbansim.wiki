@@ -34,7 +34,7 @@ Go [here](wiki/pro-forma) to learn about the UrbanSim real estate pro forma.
 
 Go [here](wiki/scenario-specification) to learn how to specify regional development scenarios using UrbanSim.
 
-Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product.
+Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product for creating scenario inputs using a 3D GIS.
 
 ### API Docs
 
