@@ -8,6 +8,8 @@ Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPytho
 
 Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
 
+Go [here](wiki/links) for a collection of links for our coding style, testing framework, etc. 
+
 ### Software Architecture
 
 Go [here](wiki/system-architecture) to read a description of the architectural design of the new UrbanSim framework.
