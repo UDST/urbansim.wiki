@@ -24,6 +24,10 @@ Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in t
 
 Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
 
+### Scenario Specification
+
+Go [here](wiki/scenario-specification) to learn how to specify regional development scenarios using UrbanSim.
+
 ### API Docs
 
 Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
