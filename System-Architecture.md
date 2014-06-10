@@ -1,6 +1,6 @@
 The architecture for UrbanSim divides the modeling system into three components:
 
-1. The [configuration files](Configuration-Files] which specify a model and store the state (e.g. the estimated coefficients).
+1. The [configuration files](Configuration-Files) which specify a model and store the state (e.g. the estimated coefficients).
 
 2. The [entry points](Models) for models.
 
