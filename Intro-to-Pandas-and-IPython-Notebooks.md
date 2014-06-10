@@ -1,7 +1,7 @@
 This page provides a brief introduction to Pandas, IPython Notebooks, and Vincent - some of the key tools that the new implementation of UrbanSim relies on.
 
 ### Pandas
-**Pandas** is a data manipulation library written in Python (http://pandas.pydata.org/).  It is an outstanding tool for data manipulation.  To get started, we recommend Wes McKinney's 10 minute tour on that webpage.
+Pandas is a data manipulation library written in Python (http://pandas.pydata.org/).  It is an outstanding tool for data manipulation.  To get started, we recommend Wes McKinney's 10 minute tour on that webpage.
 
 Pandas is like a database engine with a much easier API than SQL, and it's much faster.  It does not do multi-user edits and transactions the way a database does, however.  The previous OPUS implementation of UrbanSim (http://urbansim.org) implemented much of this functionality itself in the absence of such robust libraries - in fact, the OPUS implementation of UrbanSim was started around 2005, while Pandas didn't come on the scene until 2010.  One of the main motivations for this re-implementation of UrbanSim was to refactor the code to make it simpler, faster, and smaller, while leveraging terrific new libraries like Pandas that had solved very elegantly some of the functionality we previously had to implement in-house.
 
@@ -11,7 +11,7 @@ One note about Pandas - the real genius of the abstraction is that all records i
 
 To be clear, the canonical example is having a parcel table indexed on parcel id and a building table indexed on building_id, but with an attribute in the buildings table called parcel_id (the foreign key).  The tables can be merged using pd.merge(buildings, parcels, left_in="parcel_id", right_index=True, how="left").  You will do this a lot.  If you want a comparison of SQL and pandas, check out this [series of blog posts](http://www.gregreda.com/2013/01/23/translating-sql-to-pandas-part1/).
 
-###IPYthon
-**IPython** (http://ipython.org/) is a great interactive Python interpreter that is built on Python that helps when interacting with the operating system, profiling, parallelizing, and many other things.  One of the best features is the IPython notebook (http://ipython.org/notebook.html) is its application as a pedagogical tool - in other words it's great for demos and communicating both the input and output of Python snippets (e.g. [nbviewer](http://nbviewer.ipython.org/).  
+###IPython
+IPython (http://ipython.org/) is a great interactive Python interpreter that is built on Python that helps when interacting with the operating system, profiling, parallelizing, and many other things.  One of the best features is the IPython notebook (http://ipython.org/notebook.html) is its application as a pedagogical tool - in other words it's great for demos and communicating both the input and output of Python snippets (e.g. [nbviewer](http://nbviewer.ipython.org/).  
 
 Almost all of the examples of UrbanSim on this site are presented in notebooks.  The notebook is a fantastic tool to develop snippets of code a few lines at a time, and to capture and communicate higher-level workflows.  We use notebooks a LOT, and they are a wonderful way to avoid the command line in a cross-platform way.  In many cases, you can write entire UrbanSim models in the notebook, but this is not generally considered the best practice.  It's entirely up to you though, though we are more than happy to share with you our insights from many hours of use.
