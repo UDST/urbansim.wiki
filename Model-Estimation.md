@@ -1,4 +1,4 @@
-Click [here](http://nbviewer.ipython.org/gist/fscottfoti/9bded16af6bd65a649c1) to see an example notebook for estimating the models of UrbanSim that can be statistically estimated (typically these are hedonic price models and MNL location choice models).
+Click [here](http://nbviewer.ipython.org/urls/gist.githubusercontent.com/fscottfoti/a440b177fff7181886d5/raw/b5e7a15f94021289d48cca0e4964caa4c93ec556/estimation%20notebook) to see an example notebook for estimating the models of UrbanSim that can be statistically estimated (typically these are hedonic price models and MNL location choice models).
 
 In this notebook you first auto-import the [models](wiki/models) and [dataset](wiki/dataset) modules.  You must specify location of the HDF5 file.
 
