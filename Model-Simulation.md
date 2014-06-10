@@ -10,4 +10,4 @@ The final cell writes the output to an HDF5 file for exploration of outputs.  Th
 
 Over the 30 years, new households and jobs are added to match the control totals, prices change to match the predictive variables, and locations adjust as households and jobs move around the region.  Buildings are also added where prices make development profitable and where demand is sufficient.
 
-Note that this example only writes out the *final* year's data.  To write output every year our ever N years, just move the "save_output" command in to the for loop.
+Note that this example only writes out the *final* year's data.  To write output every year or every N years, just move the "save_output" command in to the for loop.
