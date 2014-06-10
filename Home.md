@@ -18,7 +18,7 @@ Go [here](wiki/dataset) to learn how to use the new UrbanSim data access layer.
 
 ### User Workflows
 
-Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in the IPython Notebook.
+Go [here](wiki/Model-Simulation) to learn how to run an UrbanSim simulation in the IPython Notebook.
 
 Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
 
