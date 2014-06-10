@@ -26,8 +26,6 @@ Model documentation is provided at the API level and is currently hosted [here](
 
 The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
 
-Go [here](wiki/networks) to create accessibility variables using UrbanAccess.
-
 ### Visualization
 
 Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product.
