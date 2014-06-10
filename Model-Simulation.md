@@ -1,4 +1,4 @@
-An example notebook showing how to run an UrbanSim simulation is available [here](http://nbviewer.ipython.org/gist/fscottfoti/172052e24409f3a75a22).
+An example notebook showing how to run an UrbanSim simulation is available [here](http://nbviewer.ipython.org/gist/fscottfoti/172052e24409f3a75a22).  As an UrbanSim client this notebook is often your first exposure to using UrbanSim.  Executing the cells of this simple notebook will run an entire simulation and save the output for later exploration.
 
 The first few lines read in the [models](wiki/models) and [dataset](wiki/dataset) modules and give the location of the HDF5 file which contains most of the necessary data.  Next the accessibility networks are pre-processed.
 
