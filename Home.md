@@ -44,3 +44,6 @@ The regression models, location choice models, transition models, and developer 
 
 ### Visualization
 
+Go [here](wiki/model-exploration)
+
+Go [here](wiki/geocanvas) to learn about viewing UrbanSim analytical results at the parcel level using GeoCanvas.
