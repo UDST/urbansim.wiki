@@ -9,7 +9,7 @@ Note that setting a variable dset to an instance of the Dataset class and then c
 
 The Dataset class also provides the concept of views.  This is one of the most complicated aspects of the modeling system and warrants some detailed explanation.
 
-### Dataset Views
+## Dataset Views
 
 Dataset views inherit from the [CustomDataFrame class](https://github.com/synthicity/urbansim/search?q=CustomDataFrame) which wraps one of the dataframes from the underlying dataset class.  For instance, the [example](https://gist.github.com/fscottfoti/fc1b592d58b2c2faebe8) from above has objects that wrap the Households, Jobs, Buildings, and Parcel classes (and a few other small classes for model estimation).  The purpose of the custom dataframe is four-fold.
 
@@ -41,7 +41,7 @@ Of course the modeler needs to know none of this, simply create variables on the
 
 5. Any Python variable is computable by this infrastructure, and Python variables can be defined with the "@property" decorator. An [example](https://gist.github.com/fscottfoti/fc1b592d58b2c2faebe8#file-dataset-py-L259) computes scenario specific zoning using CSV files in the data directory.
 
-## Issues to be resolved
+### Issues to be resolved
 
 There are a short list of issues in the Dataset class that will be resolved soon but which are worth noting here.
 
