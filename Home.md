@@ -8,19 +8,21 @@ Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPytho
 
 Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
 
-### Software Architecture and Workflows
+### Software Architecture
 
 Go [here](wiki/system-architecture) to read a description of the architectural design of the new UrbanSim framework.
-
-Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in the IPython Notebook.
-
-Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
 
 Go [here](wiki/models) to learn how model entry points work.
 
 Go [here](wiki/datasets) to learn how to use the new UrbanSim data access layer.
 
-### Models
+### User Workflows
+
+Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in the IPython Notebook.
+
+Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
+
+### API Docs
 
 Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
 
