@@ -34,6 +34,8 @@ Go [here](wiki/pro-forma) to learn about the UrbanSim real estate pro forma.
 
 Go [here](wiki/scenario-specification) to learn how to specify regional development scenarios using UrbanSim.
 
+Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product.
+
 ### API Docs
 
 Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
@@ -42,4 +44,3 @@ The regression models, location choice models, transition models, and developer 
 
 ### Visualization
 
-Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product.
