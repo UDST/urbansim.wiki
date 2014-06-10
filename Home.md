@@ -14,7 +14,7 @@ Go [here](wiki/system-architecture) to read a description of the architectural d
 
 Go [here](wiki/models) to learn how model entry points work.
 
-Go [here](wiki/datasets) to learn how to use the new UrbanSim data access layer.
+Go [here](wiki/dataset) to learn how to use the new UrbanSim data access layer.
 
 ### User Workflows
 
