@@ -22,5 +22,5 @@
 * [View UrbanSim Outputs as 3D Buildings in UrbanCanvas](wiki/urbancanvas)
 
 ### API Docs and Developer References
-* [API Level Model Documentation](http://synthicity.github.io/urbansim/).  
+* [API Level Model Documentation](http://synthicity.github.io/urbansim/)
 * [Links for Software Developers](wiki/links)
