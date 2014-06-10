@@ -24,6 +24,8 @@ Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in t
 
 Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
 
+Go [here](wiki/model-exploration) to learn how to explore the outputs of UrbanSim models in the IPython Notebook.
+
 ### Real Estate Pro Forma
 
 Go [here](wiki/pro-forma) to learn about the UrbanSim real estate pro forma.
