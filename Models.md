@@ -2,7 +2,7 @@ Click here to see an example of a nearly complete [model file](https://gist.gith
 
 The main point of the models.py file is to define the "entry points" into the model system.  Although UrbanSim provides the general infrastructure for a [RegressionModel](http://synthicity.github.io/urbansim/models/regression.html), it is the models.py file which adds the semantic information that a modeler expects.  In the Bay Area, there are three price/rent hedonics which all use the RegressionModel and these are defined with the entry points rsh_estimate, rrh_estimate, and nrh_estimate for estimation and rsh_simulate, rrh_simulate, and nrh_simulate for simulation on the entire population of buildings.
 
-Notice that these are extremely small stubs like the one below that pass a Pandas DataFrame into the estimation and configure the model using a [configuration file](wiki/Configuration-Files) in the yaml format.  The rsh_estimate know to read the configuration file, estimate the model defined in the configuration on the dataframe passed in, and write the estimated coefficients back to the same configuration file.
+Notice that these are frequently extremely small stubs like the one below that pass a Pandas DataFrame into the estimation and configure the model using a [configuration file](wiki/Configuration-Files) in the yaml format.  The rsh_estimate know to read the configuration file, estimate the model defined in the configuration on the dataframe passed in, and write the estimated coefficients back to the same configuration file.
 
     def rsh_estimate(dset):
        return ymr.hedonic_estimate(homesales_df(dset), "rsh.yaml")
