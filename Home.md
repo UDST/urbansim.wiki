@@ -42,7 +42,7 @@ Model documentation is provided at the API level and is currently hosted [here](
 
 The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
 
-### Visualization
+### Visualization of Model Results
 
 Go [here](wiki/model-exploration) to learn how to use the new web tools for the easiest and simplest exploration of aggregate UrbanSim results.
 
