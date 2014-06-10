@@ -48,4 +48,4 @@ Go [here](wiki/model-exploration) to learn how to use the new web tools for the 
 
 Go [here](wiki/geocanvas) to learn about viewing UrbanSim analytical results at the parcel level using GeoCanvas.
 
-Go [here](wiki/urbancanvas) to learn about viewing UrbanSim scenario outputs as proto-realistic buildings UrbanCanvas.
+Go [here](wiki/urbancanvas) to learn about viewing UrbanSim scenario outputs as proto-realistic buildings in UrbanCanvas.
