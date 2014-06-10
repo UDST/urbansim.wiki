@@ -9,5 +9,7 @@ Note that setting a variable dset to an instance of the Dataset class and then c
 
 The Dataset class also provides the concept of views.  This is one of the most complicated aspects of the modeling system and warrants some detailed explanation.
 
+### DataSet Views
+
 
 
