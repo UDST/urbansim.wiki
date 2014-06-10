@@ -6,7 +6,7 @@ Go [here](https://github.com/synthicity/urbansim/wiki/Installation-Instructions)
 
 Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPython-Notebooks) to learn a bit about the tools of the trade: Pandas and IPython Notebooks
 
-Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to predict regional real estate markets.
+Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to regional real estate markets.
 
 Go [here](wiki/links) for a collection of links for our coding style, testing framework, etc. 
 
