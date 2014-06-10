@@ -14,7 +14,9 @@ Go [here](wiki/model-simulation) to learn how to run an UrbanSim simulation in t
 
 Go [here](wiki/model-estimation) to learn how to estimate models in the IPython Notebook.
 
-Go [here](wiki/datasets) to learn how to use the new UrbanSim datasets.
+Go [here](wiki/models) to learn how model entry points work.
+
+Go [here](wiki/datasets) to learn how to use the new UrbanSim data access layer.
 
 ### Models
 
