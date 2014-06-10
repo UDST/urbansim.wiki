@@ -1,14 +1,14 @@
 ### Background
 
-First off, go [here](https://github.com/synthicity/urbansim/blob/master/README.md) to read the mission statement for this project.
+* [UrbanSim Overview](https://github.com/synthicity/urbansim/blob/master/README.md)
 
-Go [here](https://github.com/synthicity/urbansim/wiki/Installation-Instructions) to read the latest installation notes.
+* Go [here](https://github.com/synthicity/urbansim/wiki/Installation-Instructions) to read the latest installation notes.
 
-Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPython-Notebooks) to learn a bit about the tools of the trade: Pandas and IPython Notebooks
+* Go [here](https://github.com/synthicity/urbansim/wiki/Intro-to-Pandas-and-IPython-Notebooks) to learn a bit about the tools of the trade: Pandas and IPython Notebooks
 
-Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to regional real estate markets.
+* Go [here](wiki/primer) to read a primer on a typical application of UrbanSim to regional real estate markets.
 
-Go [here](wiki/links) for a collection of links for our coding style, testing framework, etc. 
+* Go [here](wiki/links) for a collection of links for our coding style, testing framework, etc. 
 
 ### Software Architecture
 
