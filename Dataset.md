@@ -19,5 +19,36 @@ DataSet views inherit from the [CustomDataFrame class](https://github.com/synthi
 
 3. Next, variables can be defined as [strings](https://gist.github.com/fscottfoti/fc1b592d58b2c2faebe8#file-dataset-py-L282) using the "@variable" decorator.  When the function returns a string, the python evaled with local variables that have the names defined in the [views](https://gist.github.com/fscottfoti/fc1b592d58b2c2faebe8#file-dataset-py-L85) method.
 
-4. Finally, the CustomDataFrame resolves all dependencies between variable computations and  
+4. Finally, the CustomDataFrame resolves all dependencies in variable computations and caches the results to increase performance.  For instance, a population density variable might be defined on the Zones objects using the code:
 
+    @variable
+    def popden(self):
+        return "households.persons.groupby(households.zone_id).sum() / parcels.acres.groupby(parcels.zone_id).sum()"
+
+This popden variable can then be transferred to the Buildings object using a variable:
+
+    @variable
+    def popden(self):
+        return "reindex(zones.popden, buildings.zone_id)"
+
+This also uses the buildings.zone_id attribute which is actually stored with the parcels.
+
+    @variable
+    def zone_id(self):
+        return "reindex(parcels.zone_id, buildings.parcel_id)"
+
+Of course the modeler needs to know none of this.  When using the [buildings view](https://gist.github.com/fscottfoti/98ce13f9abc93e59b255#file-models-py-L9) in the models.py, the popden variable is available for use in any model specification and UrbanSim will compute the complete list of dependencies for that variable.  Additionally, by default results will be cached so that, for instance, the zone_id only needs to be transferred from the parcels to the buildings object exactly once as this is an expensive operation.  Note that [clearing the cache](https://gist.github.com/fscottfoti/98ce13f9abc93e59b255#file-models-py-L40) is one of the model entry points and should be called every year of the simulation so that variables can be recomputed each year.
+
+5. Note that any Python variable is computable by this infrastructure.  Variables can be defined with the "@property" decorator. An [example](https://gist.github.com/fscottfoti/fc1b592d58b2c2faebe8#file-dataset-py-L259) computes scenario specific zoning using CSV files in the data directory.
+
+## Issues to be resolved
+
+There are a short list of issues in the Dataset class that will be resolved soon but which are worth noting here.
+
+1. First and foremost, reindexes should be implicit.  Accessing the zone_id on the buildings dataset should search the object hierarchy for the zone_id attribute (which is usually part of the parcels dataframe) and reindex appropriately.
+
+2. Second, reindexing from the same dataframe multiple times is expensive and a merge should be substituted where appropriate.
+
+3. The "@property" methods are not currently cached.  This should be done using an "@cached_property" decorator.
+
+4. Finally, the build_df method buildings a dataframe from the view taking a list of (possible computed) fields to add to the dataframe.  This list is typically omitted which computes all available attributes.  This is expensive, and where possible a list of attributes should be taken from model expressions to make build_df methods more efficient.
