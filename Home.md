@@ -36,11 +36,6 @@ Go [here](wiki/scenario-specification) to learn how to specify regional developm
 
 Go [here](wiki/urbancanvas) to learn about integration with the Synthicity UrbanCanvas product for creating scenario inputs using a 3D GIS.
 
-### API Docs
-
-Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
-
-The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
 
 ### Visualization of Model Results
 
@@ -49,3 +44,9 @@ Go [here](wiki/model-exploration) to learn how to use the new web tools for the 
 Go [here](wiki/geocanvas) to learn about viewing UrbanSim analytical results at the parcel level using GeoCanvas.
 
 Go [here](wiki/urbancanvas) to learn about viewing UrbanSim scenario outputs as proto-realistic buildings in UrbanCanvas.
+
+### API Docs
+
+Model documentation is provided at the API level and is currently hosted [here](http://synthicity.github.io/urbansim/).  
+
+The regression models, location choice models, transition models, and developer models are all documented at the API level, and more documentation will be added over time.
