@@ -12,14 +12,14 @@
 * [The New UrbanSim Real Estate Pro forma Model](wiki/pro-forma)
 
 ### User Workflows
-* [How to Run an UrbanSim Simulation](wiki/model-simulation)
-* [How to Estimate Models](wiki/model-estimation)
-* [how to explore the outputs of UrbanSim models](wiki/model-exploration)
-* [How to Specify Scenarios in UrbanSim](wiki/scenario-specification)
-* [How to Use UrbanCanvas to Interactively Create Scenario Inputs](wiki/urbancanvas)
-* [How to Use New Web Mapping to Visualize Aggregated UrbanSim Results](wiki/model-exploration)
-* [How to View UrbanSim Results at the parcel level using GeoCanvas](wiki/geocanvas)
-* [How to View UrbanSim Outputs as 3D Buildings in UrbanCanvas](wiki/urbancanvas)
+* [Run an UrbanSim Simulation](wiki/model-simulation)
+* [Estimate Models](wiki/model-estimation)
+* [Explore the outputs of UrbanSim models](wiki/model-exploration)
+* [Specify Scenarios in UrbanSim](wiki/scenario-specification)
+* [Use UrbanCanvas to Interactively Create Scenario Inputs](wiki/urbancanvas)
+* [Use New Web Mapping to Visualize Aggregated UrbanSim Results](wiki/model-exploration)
+* [View UrbanSim Results at the parcel level using GeoCanvas](wiki/geocanvas)
+* [View UrbanSim Outputs as 3D Buildings in UrbanCanvas](wiki/urbancanvas)
 
 ### API Docs and Developer References
 * [API Level Model Documentation](http://synthicity.github.io/urbansim/).  
