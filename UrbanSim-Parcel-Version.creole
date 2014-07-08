@@ -6,10 +6,10 @@ UrbanSim can be configured to run at a parcel and building level of spatial deta
 Significant efforts have been made to generalize and make the OPUS platform highly modular and flexible. One motivation for this was the desire to be able to adapt the model system from the initial gridcell application used in most early UrbanSim applications, to use parcels, or alternatively, zones, as alternative configurations. This effort has now been completed, and we have created both a parcel-level version of the model system documented in this section of the website, as well as a zone-level version of the model system documented in the [[Documentation.Zone/WebHome|Zone Model]] section of the documentation.
 
 == Models in the Parcel Version of UrbanSim
-Below are the models used in the zone version of !UrbanSim. Each model name links to a more detailed description of its objective, algorithm, configuration and data.
+Below are the models used in the zone version of UrbanSim. Each model name links to a more detailed description of its objective, algorithm, configuration and data.
 
 | **Model Name** | **Abbreviation** | **Description** |
-| Scheduled Development Events Model | [[SDEM|#SDEM]] | Handles Scheduled Development Events |
+| Scheduled Development Events Model | [[=SDEM]] | Handles Scheduled Development Events |
 | Scheduled Employment Events Model | SEEM | Handles Scheduled Employment Events |
 | Real Estate Price Model | REPM | Predicts price per unit for each building |
 | Expected Sales Price Model | ESPM | Predicts sale prices for proposed development projects |
@@ -70,7 +70,7 @@ Below is a compilation of all the tables used in the parcel version of UrbanSim.
 | zones |  Y  | Zones used in the travel model, for accessibility and density variables |
 
 
-== #SDEM
+==SDEM
 Scheduled Development Events Model (SDEM)
 
 === Objective
