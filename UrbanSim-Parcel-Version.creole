@@ -9,7 +9,7 @@ Significant efforts have been made to generalize and make the OPUS platform high
 Below are the models used in the zone version of !UrbanSim. Each model name links to a more detailed description of its objective, algorithm, configuration and data.
 
 | **Model Name** | **Abbreviation** | **Description** |
-| Scheduled Development Events Model | [[#SDEM|SDEM]] | Handles Scheduled Development Events |
+| Scheduled Development Events Model | [[SDEM|#SDEM]] | Handles Scheduled Development Events |
 | Scheduled Employment Events Model | SEEM | Handles Scheduled Employment Events |
 | Real Estate Price Model | REPM | Predicts price per unit for each building |
 | Expected Sales Price Model | ESPM | Predicts sale prices for proposed development projects |
