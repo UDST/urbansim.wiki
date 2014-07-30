@@ -34,3 +34,4 @@ Optional steps
 
 * To update code from github
     * Go to github client, double click on specific repo, and click on “sync branch”
+    * If the dependencies have changed when you update, you might need to "python setup.py develop" again to update the set of packages available to urbansim.  It can't hurt to run it and is usually a good habit to form.
