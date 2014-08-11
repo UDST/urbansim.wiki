@@ -8,7 +8,6 @@
 * [Architecture for the New UrbanSim Implementation](wiki/system-architecture)
 * [UrbanSim Models](wiki/models)
 * [Model Configuration Files](wiki/configuration-files)
-* [Using the New UrbanSim Dataset Class](wiki/dataset)
 * [The New UrbanSim Real Estate Pro forma Model](wiki/pro-forma)
 
 ### User Workflows
