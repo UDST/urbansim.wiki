@@ -1,4 +1,4 @@
-The documentation how been moved to http://synthicity.github.io/urbansim/.
+The documentation how been moved to http://synthicity.github.io/urbansim
 
 ### User Workflows
 * [Run an UrbanSim Simulation](wiki/model-simulation)
