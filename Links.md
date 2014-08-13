@@ -1,6 +1,3 @@
-Where the code will live
-* [here](https://github.com/synthicity/urbansim)
-
 Working with Git and GitHub
 * [GitHub’s Help](https://help.github.com/)
 * [GitHub Guides](https://guides.github.com/)
