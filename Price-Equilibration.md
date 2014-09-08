@@ -24,4 +24,23 @@ Here there are a few implementation choices.  Price is potentially also an inter
 
 ### How much to equilibrate
 
-There 
+There are also some implementation choices on how exactly to adjust the prices. There likely exists a way to define an adjustment (Liming's paper?) which optimizes the change in price in order to clear the market (this is likely similar to gradient descent?).  I would propose for the initial implementation to simplify this somewhat and use a more brute force method.  The algorithm takes these parameters
+
+* the max adjustment per iteration
+* the max number of iterations
+* last year's price multipliers
+* a function which maps demand-supply ratios to price multipliers
+
+Essentially each zone has a demand-supply ratio which were computed as described above for each submarket (zone) and these ratios get converted to price multipliers that operate at the same submarket (zone) level.  In fact, the simplest version is probably for the ratios to be used as the multipliers - i.e. where demand exceeds supply by 10%, prices are raised by 10%.  This change in price is probably capped at a maximum adjustment per iteration which is user defined (maybe 10%).  
+
+The algorithm then reruns with new prices (the price column times the price multipliers) and has new set of demand-supply ratios.  The algorithm can exit on a fixed number of iterations, which caps the adjustment of prices per year at the max number of iterations times the max adjustment per iteration.
+
+## Outputs
+
+Presumably the price multipliers are stored and carried forward from year-to-year as the starting place for next year's PDF.  These price multipliers are zonal attributes so they can also be mapped for a given year or charted for each zone over the years of the simulation.
+
+The real output from the simulation is the impact of the prices on development feasibility in the high-demand low-supply areas.  It will be interesting to run a simulation with price equilibration turned on compared to price equilibration turned off and look at the difference in the sum of developed units per zone, especially as contrasted with the map of price shifters described in the previous paragraph.  We should quickly learn if increased prices serve to increase development, or if zoning simply drives up prices in the areas of high demand without increasing feasibility (presumably because zoning restricts denser development even if it would be feasible).  A notebook of these outcomes as maps or charts is also within the scope of this task.
+
+## Open Questions
+
+* Is this primarily for residential/housing or should we implement for non-residential as well?
